@@ -1,0 +1,12 @@
+[
+  {"name": "Leanne Graham", "row": 0, "bench": 0, "seat": 0},
+  {"name": "Ervin Howell", "row": 0, "bench": 0, "seat": 1},
+  {"name": "Clementine Bauch", "row": 0, "bench": 0, "seat": 2},
+  {"name": "Patricia Lebsack", "row": 0, "bench": 1, "seat": 0},
+  {"name": "Chelsey Dietrich", "row": 0, "bench": 1, "seat": 1},
+  {"name": "Mrs. Dennis Schulist", "row": 0, "bench": 1, "seat": 2},
+  {"name": "Kurtis Weissnat", "row": 1, "bench": 0, "seat": 0},
+  {"name": "Nicholas Runolfsdottir V", "row": 1, "bench": 0, "seat": 1},
+  {"name": "Glenna Reichert", "row": 1, "bench": 0, "seat": 2},
+  {"name": "Clementina DuBuque", "row": 1, "bench": 1, "seat": 0}
+]
